@@ -22,7 +22,7 @@
     "qa": "npm run build && npm run test:coverage && npm run audit:prod && npm run test:e2e"
   },
   "dependencies": {
-    "@fontsource/instrument-sans": "5.3.0",
+    "@fontsource/instrument-sans": "5.3.1",
     "@fontsource/instrument-serif": "5.3.0",
     "@supabase/postgrest-js": "2.117.2",
     "preact": "10.29.8"
